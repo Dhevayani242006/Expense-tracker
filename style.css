@@ -1,0 +1,191 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+}
+
+
+.container {
+    width: 420px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+
+h1 {
+    text-align: center;
+}
+
+
+.balance-box {
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+
+.income,
+.expense {
+    width: 45%;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+
+.income {
+    background: #d1fae5;
+}
+
+
+.expense {
+    background: #fee2e2;
+}
+
+
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+button {
+    width: 95%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+li {
+    list-style: none;
+    background: #f1f5f9;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+
+li button {
+    width: auto;
+    float: right;
+    background: #dc2626;
+    padding: 5px 10px;
+}
+@media (max-width: 500px) {
+
+    .container {
+        width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+
+    h1 {
+        font-size: 25px;
+    }
+
+
+    .summary {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+
+    .income,
+    .expense {
+        width: 90%;
+        margin: auto;
+    }
+
+
+    input,
+    button {
+        width: 90%;
+    }
+
+
+}
+.dark {
+    background: #121212;
+    color: white;
+}
+
+
+.dark .container {
+    background: #1e1e1e;
+}
+
+
+.dark li {
+    background: #333;
+    color: white;
+}
+
+
+.dark input {
+    background: #333;
+    color: white;
+}
+li button {
+    width: auto;
+    margin-left: 5px;
+}
+small {
+    color: gray;
+    font-size: 12px;
+}
+select {
+    width: 95%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: gray;
+}
+li {
+    animation: slide 0.3s ease;
+}
+
+
+@keyframes slide {
+
+    from {
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+}
